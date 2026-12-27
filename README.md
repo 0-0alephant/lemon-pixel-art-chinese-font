@@ -11,6 +11,9 @@ custom designed GB2312 chinese pixel art font
 
 <img width="356" height="334" alt="preview" src="https://github.com/user-attachments/assets/84a2a418-df09-47eb-9cac-1b599133e1d2" />
 
+后续会放出更多预览，敬请期待
+
+
 许可协议:
 非商用使用-免费
 
