@@ -1,8 +1,8 @@
-# pixel-art-simple-chinese-font-lemon
+# pixel-art-simple-chinese-font-lemon 
 custom designed GB2312 chinese pixel art font
 
 像素中文字体 柠檬像素字体
-基于GB2312构建的像素中文字体，如果缺少哪些字请联系我 1006936248@qq.com
+基于GB2312构建的像素中文字体，当前完成度 79%，如果缺少哪些字请联系我 1006936248@qq.com
 
 此字体为本人原创，由于在互联网上没有找到我喜欢的像素字体，出于个人审美，设计了这款字体
 
