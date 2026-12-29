@@ -1,7 +1,8 @@
+
 # pixel-art-simple-chinese-font-lemon 
 custom designed GB2312 chinese pixel art font
 
-<img width="450" height="300" alt="Lemon-Poster" src="https://github.com/user-attachments/assets/091f4ae8-0a32-4420-b0d6-ca54899804c9" />
+<img width="450" height="300" alt="Lemon-Poster" src="https://github.com/user-attachments/assets/0ff459b7-755b-4d6b-b810-a8cb4c35f1cc" />
 
 像素中文字体 柠檬像素字体
 基于GB2312构建的像素中文字体，当前完成度 79%，如果缺少哪些字请联系我 1006936248@qq.com
