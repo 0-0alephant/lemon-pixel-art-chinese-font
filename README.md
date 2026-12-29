@@ -21,3 +21,4 @@ custom designed GB2312 chinese pixel art font
 非商用使用-免费
 
 单个工程商用-￥2000，例如独立游戏项目，其它类型项目请联系上面邮箱
+checkout https://0-0alephant.itch.io/lemon-chinese-pixel-art-font
