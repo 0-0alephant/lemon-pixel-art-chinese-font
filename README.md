@@ -1,6 +1,7 @@
 
 # pixel-art-simple-chinese-font-lemon 
-custom designed GB2312 chinese pixel art font
+## This project is under active development and may change in future releases.
+Custom designed GB2312 chinese pixel art font
 
 <img width="450" height="300" alt="Lemon-Poster" src="https://github.com/user-attachments/assets/0ff459b7-755b-4d6b-b810-a8cb4c35f1cc" />
 
